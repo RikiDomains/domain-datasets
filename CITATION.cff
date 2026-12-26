@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these datasets in research, articles, or tools, please cite them as below."
+title: "Riki Domains Public Domain Datasets (TLD Purchase Shares & Zone Resilience Index)"
+version: "2026.12"
+date-released: "2026-12-15"
+url: "https://rikidomains.at/en/domain-purchase-statistics-by-zone/"
+repository-code: "https://github.com/RikiDomains/domain-datasets"
+license: "CC-BY-4.0"
+authors:
+  - name: "Riki Domains"
+    website: "https://rikidomains.at"
+keywords:
+  - domains
+  - tld
+  - dns
+  - rdap
+  - whois
+  - dataset
